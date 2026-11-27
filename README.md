@@ -42,6 +42,11 @@ Each branch has detailed READMEs describing exact syntax.
 Examples
 --------
 
+To download the 6.18.54-2.2.0 release
+```
+$ repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.18.54-2.2.0.xml
+```
+
 To download the 6.18.37-2.1.0 release
 ```
 $ repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.18.37-2.1.0.xml
