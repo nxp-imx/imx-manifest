@@ -1,18 +1,18 @@
 i.MX Repo Manifest README
 =========================
 
-This repo is used to download manifests for i.MX BSP releases.
+This repository is used to download manifests for i.MX BSP releases.
 
-Specific instructions reside in READMEs in each branch.
+Specific instructions are provided in README files in each branch.
 
-The branch name is based on the release type, Linux or Android, and the Yocto Project release name, with manifests in each branch tied to the base BSP release.
+The branch name is based on the release type (Linux or Android) and the Yocto Project release name, with manifests in each branch tied to the base BSP release.
 
 For example, for i.MX Linux BSP releases based on Yocto Project `Wrynose`, the branch is `imx-linux-wrynose`.
 
 Install the `repo` utility
 --------------------------
 
-To use this manifest repo, the `repo` tool must be installed first.
+To use this manifest repository, the `repo` tool must be installed first.
 
 ```
 $ mkdir ~/bin
@@ -23,8 +23,8 @@ $ PATH=${PATH}:~/bin
 
 Install essential host packages
 --------------------------------
-Your Build Host must install required packages for the Yocto build.
-Reference to the section "Build Host Packages" in the document "Yocto Project Quick build".
+Your build host must install the required packages for the Yocto build.
+Refer to the "Build Host Packages" section in the "Yocto Project Quick Build" document.
 - https://docs.yoctoproject.org/6.0/brief-yoctoprojectqs/index.html#build-host-packages
 
 Download the Yocto Project BSP
@@ -37,7 +37,7 @@ $ repo init -u https://github.com/nxp-imx/imx-manifest -b <branch name> [-m <rel
 $ repo sync
 ```
 
-Each branch has detailed READMEs describing exact syntax.
+Each branch has a detailed README describing exact syntax.
 
 Examples
 --------
@@ -57,24 +57,22 @@ To download the 6.18.20-2.0.0 release
 $ repo init -u https://github.com/nxp-imx/imx-manifest -b imx-linux-wrynose -m imx-6.18.20-2.0.0.xml
 ```
 
-Setup the build folder for a BSP release
+Set up the build folder for a BSP release
 -----------------------------------------
 
-Note: The remaining instructions are for setting up a BSP release only. For setting
-up a demo, please see `imx-manifest/README-<demo>` for further instructions.
+Note: The remaining instructions are for setting up a BSP release only. For setting up a demo, see `imx-manifest/README-<demo>` for further instructions.
 
 ```
 $ [MACHINE=<machine>] [DISTRO=fsl-imx-<backend>] source ./imx-setup-release.sh -b bld-<backend>
 ```
 where
-- `<machine>` -- Machine configure file (default: `imx6qsabresd`)
+- `<machine>` -- Machine configuration file (default: `imx6qsabresd`)
 - `<backend>` -- Graphics backend type
     - `xwayland`  Wayland with X11 support (default distro)
     - `wayland`   Wayland
     - `fb`        Framebuffer (not supported for i.MX 8 and 9)
 
-Note: If the poky community distro is used, then build breaks will happen with some
-components using our `meta-imx` layer.
+Note: If the Poky community distro is used, build breaks can occur with some components in the `meta-imx` layer.
 
 Examples:
 - Setup for XWayland.
@@ -95,5 +93,4 @@ Some image recipes:
 | ---------------------|---------------------------------------------------|
 | imx-image-core       | base image with Weston desktop                    |
 | imx-image-multimedia | image with multimedia and graphics                |
-| imx-image-full       | image with multimedia and machine learning and Qt |
-
+| imx-image-full       | image with multimedia, machine learning, and Qt   |
