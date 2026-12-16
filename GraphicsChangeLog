@@ -39,6 +39,43 @@ YOCIMX-10439    Mesa i.MX performance default: Vulkan WSI skips the redundant PR
 YOCIMX-10455    Mesa i.MX performance default: tuned tiler heap chunk limit for OpenGL ES
 YOCIMX-10509    G2D packages renamed to imx-g2d-{dpu,gpu,pxp} and moved to the imx_2.6 branch
 
+L6.18.37-2.1.0
+======================
+Key Features
+    - Arm Mali DDK r56p0-18eac0
+    - Weston 15.0.1 (iMX 8/9)
+    - Weston 10.0.5 (iMX 6/7)
+    - Vulkan CTS 1.4.5.0
+
+Improvements and Bug fixes
+LF-18503    Multiple GLES conformance parallel tests failed with segfault
+LF-18407    Vulkan conformance test had some cases failed
+LF-18435    gputop utilization data on page 4 incorrect
+LF-18367    opencv stress test fails (opencv_test_bioinspired, opencv_test_core)
+LF-17809    Qt Python PySide6 example fails
+LF-18310    weston-simple-dmabuf-egl failed to get gbm_bo_handle
+LF-17972    g2d-dpu: add P010 support for imx952
+LF-18856    Vulkan_Sascha test failed -- resolved by DDK update (r56p0)
+LF-18981    SDK GLES3.0/GLES2.0 apps have abnormal display -- resolved by DDK
+LF-18969    GFXBench GLES test failed -- resolved by DDK update
+LF-18953    glslsandbox shader test failed -- resolved by DDK update
+LF-18747    OpenCL Piglit test failed -- resolved by DDK update
+LF-18767    libmali.so shows working tree dirty GPU version string
+LF-18998    ES3.1 CTS test failed in multiple cases -- upstream OSS fix
+LF-19009    ES3.1 CTS test failed -- upstream OSS fix
+LF-19026    Vulkan CTS present_timing wayland case failed -- upstream OSS fix
+LF-18344    OpenCL 3.0 CTS had 7 tests failed -- upstream OSS fix
+LF-19000    egl_test returns EGL_NOT_INITIALIZED and buffer overflow abort
+LF-19006    glslsandbox shader test failed on some shaders
+LF-18811    Wayland gst_wl_display_thread_run error in video playback
+LF-18966    libmali.so contains dirty build artifact in GPU version check
+LF-18491    Conti Benchmark flushswap/finishswap shows GPU performance degradation
+LF-18336    mm07 performance test hangs on fm_oes2_mobile_player
+LF-18339    glslsandbox shader test failed on some shaders
+LF-18322    chromium MESA-LOADER failed to retrieve device information
+LF-18147    weston: add P010 format support in g2d-renderer
+LF-18648    Add virtio GPU test for mesa panthor driver
+
 L6.18.20-2.0.0
 ======================
 Key Features
@@ -334,6 +371,24 @@ LF-18399    opencv_test_imgcodecs ran out of memory on i.MX8ULP (BMP image over 
 YOCIMX-10609    OpenCV: backport upstream fix for UMat map-count handling (random core dump)
 YOCIMX-10615    es2gears (mesa-demos) crashed on Wayland when the seat has no keyboard
 YOCIMX-10509    G2D packages renamed to imx-g2d-{gpu,dpu,pxp} and moved to the imx_2.6 branch
+
+L6.18.37-2.1.0
+======================
+Key Features
+    - Weston 15.0.1 (iMX 8/9)
+    - Weston 10.0.5 (iMX 6/7)
+    - Vulkan CTS 1.4.5.0
+
+Improvements and Bug fixes
+LF-18491    [i.MX8MM] Conti Benchmark flushswap/finishswap shows 6%-67% GPU performance degradation
+LF-18863    [i.MX8MP-FRDM] ara2 NPU service stop operation timed out after 200s
+LF-17809    [i.MX8MP/8ULP/8MM/8MQ/8MN] Qt Python PySide6 example fails
+MGS-9135    [Canonical][Ubuntu] Remove hardcoded EGL paths
+MGS-9069    [PSIRT][i.MX8MP] Mismatch lifetime between GEM/GALCORE on Vivante/Galcore kernel driver
+MGS-9033    Confirm when the GPU driver is probed
+MGS-8806    [gputop/libgpuperfcnt] Fix Coverity issues
+MGS-8528    [Canonical][i.MX8MM] out-of-bound access in _PowerEnum in GPU driver
+MGS-8650    mxc: gpu-viv: use in_hardirq()
 
 L6.18.20-2.0.0
 ======================
