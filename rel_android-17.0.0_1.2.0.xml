@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+<include name="aosp-android-17.0.0_1.2.0.xml"/>
+
+<remote name="imx-android" fetch="https://github.com/nxp-imx-android" review="" />
+<remote name="imx-linux-sdk" fetch="https://github.com/nxp-imx" review="" />
+<remote name="imx-proprietary" fetch="https://github.com/nxp/" review="" />
+
+<project path="vendor/nxp/imx-firmware" name="imx-firmware" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+
+<!-- For imx public git. -->
+<project path="vendor/nxp-opensource/uboot-imx" name="uboot-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/arm-trusted-firmware" name="imx-atf" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-sm" name="imx-sm" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-oei" name="imx-oei" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-lib" name="imx-lib" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-mkimage" name="imx-mkimage" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/kernel_imx" name="linux-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/libcamera" name="libcamera" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/libdrm-imx" name="libdrm-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/libgpuperfcnt" name="libgpuperfcnt" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/gputop" name="imx-gputop" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/mesa-imx" name="mesa-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-dpu-g2d" name="imx-dpu-g2d" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-gpu-g2d" name="imx-gpu-g2d" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-g2d-pxp" name="imx-g2d-pxp" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/nxp-mwifiex" name="mwifiex" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/nn-sl-imx" name="android-imx_nn-sl-imx" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/tensorflow-imx" name="tensorflow-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/tflite-neutron-delegate" name="tflite-neutron-delegate" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/tflite-vx-delegate-imx" name="tflite-vx-delegate-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/tim-vx-imx" name="tim-vx-imx" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/verisilicon_sw_isp_vvcam" name="isp-vvcam" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/simw-devicelink" name="el2go-agent" remote="imx-proprietary" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp/neo-ipa-uguzzi" name="neo-ipa-uguzzi" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+
+<project path="device/nxp" name="android-imx_device_fsl" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" >
+<linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
+<linkfile src="common/tools/setup_android_kernel_bazel.sh" dest="setup_android_kernel_bazel.sh" />
+</project>
+<project path="vendor/nxp-opensource/imx" name="android-imx_platform_hardware_imx" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/fsl_imx_demo" name="android-imx_platform_packages_apps_fsl_imx_demo" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-gki" name="android-imx_imx-gki" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-gbl" name="android-imx_imx-gbl" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-parser" name="imx-parser" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx-mp4-parser" name="imx-mp4-parser" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx_android_mm" name="android-imx_android_mm" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="vendor/nxp-opensource/imx_opencl_converter" name="imx-opencl-converter" remote="imx-linux-sdk" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/nxp/libbt" name="android-imx_platform_hardware_nxp_libbt" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/nxp/wlan" name="android-imx_platform_hardware_nxp_wlan" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/mbedtls_imx" name="android-imx_github_mbedtls" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+
+<!-- For NXP modified aosp git. -->
+<project path="art" name="aosp_platform_art" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="bionic" name="aosp_platform_bionic" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="bootable/recovery" name="aosp_platform_bootable_recovery" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="build/soong" name="aosp_platform_build_soong" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0">
+<linkfile src="root.bp" dest="Android.bp" />
+<linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+</project>
+<project path="build/release" name="aosp_platform_build_release" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="development" name="aosp_platform_development" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="device/google/cuttlefish" name="aosp_device_google_cuttlefish" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="device/google/trout" name="aosp_device_google_trout" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="external/aac" name="aosp_platform_external_aac" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/avb" name="aosp_platform_external_avb" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/conscrypt" name="aosp_platform_external_conscrypt" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/exfatprogs" name="aosp_platform_external_exfatprogs" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/freetype" name="aosp_platform_external_freetype" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/hplip" name="aosp_platform_external_hplip" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libavc" name="aosp_platform_external_libavc" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libcupsfilters" name="aosp_platform_external_libcupsfilters" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libhevc" name="aosp_platform_external_libhevc" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libjxl" name="aosp_platform_external_libjxl" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libopenapv" name="aosp_platform_external_libopenapv" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libpng" name="aosp_platform_external_libpng" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libppd" name="aosp_platform_external_libppd" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/libyaml" name="aosp_platform_external_libyaml" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/skia" name="aosp_platform_external_skia" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="external/swiftshader" name="aosp_platform_external_swiftshader" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/tinyalsa_new" name="aosp_platform_external_tinyalsa_new" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="external/tremolo" name="aosp_platform_external_tremolo" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/wpa_supplicant_8" name="aosp_platform_external_wpa_supplicant_8" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="frameworks/av" name="aosp_platform_frameworks_av" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="frameworks/base" name="aosp_platform_frameworks_base" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="frameworks/native" name="aosp_platform_frameworks_native" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="frameworks/opt/telephony" name="aosp_platform_frameworks_opt_telephony" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/google/camera" name="aosp_platform_hardware_google_camera" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/interfaces" name="aosp_platform_hardware_interfaces" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/nxp/nfc" name="aosp_platform_hardware_nxp_nfc" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/nxp/secure_element" name="aosp_platform_hardware_nxp_secure_element" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="hardware/st/nfc" name="aosp_platform_hardware_st_nfc" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/Camera2" name="aosp_platform_packages_apps_Camera2" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/Car/Settings" name="aosp_platform_packages_apps_Car_Settings" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/ContactsPicker" name="aosp_platform_packages_apps_ContactsPicker" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/Launcher3" name="aosp_platform_packages_apps_Launcher3" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/ManagedProvisioning" name="aosp_platform_packages_apps_ManagedProvisioning" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/Settings" name="aosp_platform_packages_apps_Settings" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/SoundRecorder" name="aosp_platform_packages_apps_SoundRecorder" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/TV" name="aosp_platform_packages_apps_TV" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/apps/TvSettings" name="aosp_platform_packages_apps_TvSettings" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/inputmethods/LatinIME" name="aosp_platform_packages_inputmethods_LatinIME" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/adb" name="aosp_platform_packages_modules_adb" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Bluetooth" name="aosp_platform_packages_modules_Bluetooth" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/IntentResolver" name="aosp_platform_packages_modules_IntentResolver" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/NeuralNetworks" name="aosp_platform_packages_modules_NeuralNetworks" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Nfc" name="aosp_platform_packages_modules_Nfc" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Profiling" name="aosp_platform_packages_modules_Profiling" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Telephony" name="aosp_platform_packages_modules_Telephony" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Uwb" name="aosp_platform_packages_modules_Uwb" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/modules/Wifi" name="aosp_platform_packages_modules_Wifi" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/providers/ContactsProvider" name="aosp_platform_packages_providers_ContactsProvider" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/providers/DownloadProvider" name="aosp_platform_packages_providers_DownloadProvider" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/providers/MediaProvider" name="aosp_platform_packages_providers_MediaProvider" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/providers/TelephonyProvider" name="aosp_platform_packages_providers_TelephonyProvider" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/BuiltInPrintService" name="aosp_platform_packages_services_BuiltInPrintService" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/DeviceAsWebcam" name="aosp_platform_packages_services_DeviceAsWebcam" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/Iwlan" name="aosp_platform_packages_services_Iwlan" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/Mms" name="aosp_platform_packages_services_Mms" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/Telecomm" name="aosp_platform_packages_services_Telecomm" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="packages/services/Telephony" name="aosp_platform_packages_services_Telephony" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/ca-certificates" name="aosp_platform_system_ca-certificates" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/fs/fs_mgr" name="aosp_platform_system_fs_fs_mgr" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/libfmq" name="aosp_platform_system_libfmq" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/libufdt" name="aosp_platform_system_libufdt" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/media" name="aosp_platform_system_media" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="system/memory/libion" name="aosp_platform_system_memory_libion" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/core" name="aosp_platform_system_core" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/chre" name="aosp_platform_system_chre" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+<project path="system/sepolicy" name="aosp_platform_system_sepolicy" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+
+<!-- For NXP modified aosp Trusty OS git. -->
+<project path="system/keymint" name="aosp_platform_system_keymint" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="system/teeui" name="aosp_platform_system_teeui" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/boringssl" name="aosp_platform_external_boringssl" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/open-dice" name="aosp_platform_external_open-dice" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="external/trusty/lk" name="aosp_trusty_lk_common" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/hardware/nxp" name="aosp_trusty_lk_nxp" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/kernel" name="aosp_trusty_lk_trusty" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/user/app/avb" name="aosp_trusty_app_avb" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/user/app/storage" name="aosp_trusty_app_storage" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/user/app/confirmationui" name="aosp_trusty_app_confirmationui" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/user/app/keymint" name="aosp_trusty_app_keymint" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/user/base" name="aosp_trusty_lib" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" />
+<project path="trusty/vendor/google/aosp" name="aosp_trusty_vendor_google_aosp" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0" >
+<!-- Install lk_inc.mk into trusty root -->
+<copyfile src="lk_inc.mk" dest="lk_inc.mk" />
+</project>
+
+<!-- For NXP Trusty OS git. -->
+<project path="trusty/device/nxp/imx8" name="aosp_trusty_device_nxp_imx8m" remote="imx-android" revision="refs/tags/android-17.0.0_1.2.0"/>
+</manifest>
